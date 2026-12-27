@@ -6,7 +6,7 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange)
 ![XGBoost](https://img.shields.io/badge/Model-XGBoost-red)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit)
-![Status](https://img.shields.io/badge/Status-Academic%20Project-success)
+![Status](https://img.shields.io/badge/Status-Academic%20Project-success) 
 
 ## 📌 Project Overview
 
