@@ -1,0 +1,5 @@
+maintenance_priority,track_count,average_priority_score,maximum_priority_score,anomaly_count
+Immediate,886,92.01,100.0,147
+Very High,803,72.88,84.97,74
+High,1714,64.98,69.99,21
+Planned,1597,43.44,49.99,8

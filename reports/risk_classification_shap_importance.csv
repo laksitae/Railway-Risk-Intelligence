@@ -1,0 +1,25 @@
+Feature,Mean_Absolute_SHAP
+remainder__infrastructure_condition,1.22371
+remainder__maintenance_gap,0.74555224
+remainder__age_traffic_interaction,0.6947501
+remainder__axle_load,0.6464499
+remainder__traffic_maintenance_pressure,0.5084265
+remainder__track_age,0.44900197
+remainder__track_deformation,0.4471404
+remainder__inspection_interval,0.40691888
+remainder__maintenance_frequency,0.27379963
+remainder__temperature,0.25450668
+remainder__traffic_density,0.23670365
+remainder__vibration_level,0.19078243
+remainder__combined_stress,0.1626272
+remainder__corrosion_level,0.11182776
+remainder__environmental_stress,0.104169995
+remainder__rainfall,0.09164968
+categorical__track_age_group_New,0.021925874
+categorical__track_age_group_Moderate,0.013279274
+remainder__high_axle_load,0.013053312
+categorical__track_age_group_Very New,0.010586795
+categorical__track_age_group_Very Old,0.009994872
+remainder__older_track,0.005480093
+categorical__track_age_group_Old,0.003847208
+remainder__heavy_traffic,0.0011741036

@@ -1,0 +1,5 @@
+risk_score_band,track_count,average_risk_score,maximum_risk_score
+Critical,959,90.39,100.0
+High,2431,67.09,75.0
+Low,60,19.76,24.95
+Medium,1550,44.36,49.99
